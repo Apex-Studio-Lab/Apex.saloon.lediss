@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Experience luxury salon services, hair styling, skincare and bridal makeup. Book your appointment on WhatsApp.">
+
+  <title>ÉLÉGANCE | Luxury Salon & Beauty Studio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- INTRO ANIMATION -->
+  <div class="loader" id="loader">
+    <h1>ÉLÉGANCE</h1>
+    <p>THE ART OF BEAUTY</p>
+    <div class="loader-line"></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#" class="logo">ÉLÉGANCE<span>.</span></a>
+
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#booking" class="nav-btn">BOOK NOW ↗</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content reveal">
+      <p class="eyebrow">LUXURY BEAUTY & WELLNESS STUDIO</p>
+
+      <h1>Beauty is an art.<br>
+        <span>Make it timeless.</span>
+      </h1>
+
+      <p class="hero-desc">
+        Experience the perfect blend of luxury, elegance
+        and expert beauty care.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#booking" class="gold-btn">BOOK YOUR EXPERIENCE ↗</a>
+        <a href="#services" class="text-btn">EXPLORE SERVICES ↓</a>
+      </div>
+    </div>
+
+    <div class="hero-bottom">
+      <span>01 / 03</span>
+      <span>YOUR BEAUTY DESTINATION</span>
+      <span>SCROLL TO EXPLORE ↓</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="about-image reveal">
+      <img
+        src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1000"
+        alt="Luxury salon interior">
+      <div class="image-label">A WORLD OF BEAUTY</div>
+    </div>
+
+    <div class="about-content reveal">
+      <p class="eyebrow">WELCOME TO ÉLÉGANCE</p>
+      <h2>Where beauty meets <i>luxury.</i></h2>
+
+      <p>
+        Step into a world designed around you.
+        From beautiful transformations to relaxing
+        self-care experiences, we make every visit special.
+      </p>
+
+      <div class="about-stats">
+        <div><strong>10+</strong><span>Expert Services</span></div>
+        <div><strong>100%</strong><span>Personal Care</span></div>
+      </div>
+
+      <a href="#booking" class="dark-btn">DISCOVER MORE ↗</a>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="section-heading reveal">
+      <p class="eyebrow">OUR SIGNATURE SERVICES</p>
+      <h2>Indulge in <i>excellence.</i></h2>
+      <p>Everything you need to look and feel extraordinary.</p>
+    </div>
+
+    <div class="service-grid">
+
+      <article class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1560869713-da86a9ecb4e3?w=800" alt="Hair styling">
+        <div class="service-info">
+          <span>01 / HAIR</span>
+          <h3>Hair Styling</h3>
+          <a href="#booking" data-service="Hair Styling">BOOK SERVICE ↗</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800" alt="Hair colour">
+        <div class="service-info">
+          <span>02 / COLOUR</span>
+          <h3>Hair Colour</h3>
+          <a href="#booking" data-service="Hair Colour">BOOK SERVICE ↗</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800" alt="Facial treatment">
+        <div class="service-info">
+          <span>03 / SKIN</span>
+          <h3>Skin & Facial</h3>
+          <a href="#booking" data-service="Skin & Facial">BOOK SERVICE ↗</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=800" alt="Makeup">
+        <div class="service-info">
+          <span>04 / MAKEUP</span>
+          <h3>Bridal Makeup</h3>
+          <a href="#booking" data-service="Bridal Makeup">BOOK SERVICE ↗</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800" alt="Nail art">
+        <div class="service-info">
+          <span>05 / NAILS</span>
+          <h3>Nail Art</h3>
+          <a href="#booking" data-service="Nail Art">BOOK SERVICE ↗</a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=800" alt="Spa treatment">
+        <div class="service-info">
+          <span>06 / WELLNESS</span>
+          <h3>Hair Spa & Wellness</h3>
+          <a href="#booking" data-service="Hair Spa & Wellness">BOOK SERVICE ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- PROMO -->
+  <section class="promo">
+    <div class="promo-content reveal">
+      <p class="eyebrow">A LITTLE EXTRA LOVE</p>
+      <h2>Your beauty deserves<br><i>something special.</i></h2>
+      <p>Explore our exclusive salon packages and personalised experiences.</p>
+      <a href="#booking" class="gold-btn">EXPLORE PACKAGES ↗</a>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery section" id="gallery">
+    <div class="section-heading reveal">
+      <p class="eyebrow">OUR BEAUTY JOURNAL</p>
+      <h2>Moments of <i>glamour.</i></h2>
+    </div>
+
+    <div class="gallery-grid">
+      <img class="reveal" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=800" alt="Salon styling">
+      <img class="reveal" src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=800" alt="Beauty care">
+      <img class="reveal" src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?w=800" alt="Salon interior">
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why section">
+    <div class="section-heading reveal">
+      <p class="eyebrow">THE ÉLÉGANCE PROMISE</p>
+      <h2>More than a salon.<br><i>A feeling.</i></h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-item reveal">
+        <span>✧</span>
+        <h3>Expert Professionals</h3>
+        <p>Experienced beauty specialists who understand your style.</p>
+      </div>
+
+      <div class="why-item reveal">
+        <span>✧</span>
+        <h3>Premium Products</h3>
+        <p>Carefully selected professional beauty products.</p>
+      </div>
+
+      <div class="why-item reveal">
+        <span>✧</span>
+        <h3>Hygiene First</h3>
+        <p>Clean, comfortable and hygienic salon experiences.</p>
+      </div>
+
+      <div class="why-item reveal">
+        <span>✧</span>
+        <h3>Personalised Care</h3>
+        <p>Beauty experiences designed around your preferences.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="booking section" id="booking">
+    <div class="booking-text reveal">
+      <p class="eyebrow">YOUR MOMENT STARTS HERE</p>
+      <h2>Let's create your<br><i>perfect look.</i></h2>
+      <p>Reserve your appointment in a few simple steps.</p>
+      <p class="booking-note">✧ Your booking request will open directly in WhatsApp.</p>
+    </div>
+
+    <form class="booking-form reveal" id="bookingForm">
+
+      <label>Your Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label>Phone Number</label>
+      <input type="tel" id="phone" placeholder="10-digit mobile number"
+             pattern="[0-9]{10}" maxlength="10" required>
+
+      <label>Select Service</label>
+      <select id="service" required>
+        <option value="">Choose your service</option>
+        <option>Hair Styling</option>
+        <option>Hair Colour</option>
+        <option>Skin & Facial</option>
+        <option>Bridal Makeup</option>
+        <option>Nail Art</option>
+        <option>Hair Spa & Wellness</option>
+        <option>Other</option>
+      </select>
+
+      <label>Preferred Date</label>
+      <input type="date" id="date" required>
+
+      <label>Preferred Time</label>
+      <select id="time" required>
+        <option value="">Choose time</option>
+        <option>10:00 AM</option>
+        <option>11:00 AM</option>
+        <option>12:00 PM</option>
+        <option>01:00 PM</option>
+        <option>02:00 PM</option>
+        <option>03:00 PM</option>
+        <option>04:00 PM</option>
+        <option>05:00 PM</option>
+        <option>06:00 PM</option>
+      </select>
+
+      <label>Additional Message</label>
+      <textarea id="message" placeholder="Tell us your requirements..."></textarea>
+
+      <button type="submit" class="gold-btn submit-btn">
+        SEND BOOKING ON WHATSAPP ↗
+      </button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-main">
+      <div>
+        <a href="#" class="logo">ÉLÉGANCE<span>.</span></a>
+        <p>Beauty is not just a look.<br>It's an experience.</p>
+      </div>
+
+      <div>
+        <h1>Explore</h1>
+        <a href="#home"><h2>Home</h2>
+        <a href="#about"><h2>About</h2>
+        <a href="#services"><h2>Service</h2>
+        <a href="#gallery"><h2>Gallery</h2>
+      </div>
+
+      <div>
+        <h1>Visit Us</h1>
+       <h2> <p>Your Salon Address Here</p>
+        <p>Monday – Sunday</p>
+        <p>10 AM – 8 PM</p></h2>
+      </div>
+
+      <div>
+        <h1>Connect</h1>
+        <p>+91 XXXXX XXXXX</p>
+        <a href="#booking">Book Appointment ↗</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 ÉLÉGANCE SALON. ALL RIGHTS RESERVED.
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/919893955720" class="whatsapp-float"
+     target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WA</a>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
